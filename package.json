@@ -1,0 +1,13 @@
+{
+  "name": "campus-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "校园集市 · 智能求购与到货提醒原型",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

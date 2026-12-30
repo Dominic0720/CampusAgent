@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>校园集市 · 智能求购助手</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="assets/hero.webp" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <button class="brand" data-act="home">
+          <b data-icon="Store"></b>校园集市
+        </button>
+        <nav id="nav" aria-label="主导航"></nav>
+        <div class="tools">
+          <button class="outline" data-act="simulate">
+            <i data-icon="Plus"></i>模拟上新</button
+          ><button
+            class="round"
+            title="演示设置"
+            aria-label="演示设置"
+            data-act="settings"
+            data-icon="SlidersHorizontal"
+          ></button>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="app"></main>
+    <dialog id="modal"></dialog>
+    <div role="status" id="toast"></div>
+    <footer class="wrap">
+      校园集市求购助手 · 独立演示原型 · 商品、卖家与消息均为模拟数据
+    </footer>
+    <script src="assets/icons.js"></script>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
